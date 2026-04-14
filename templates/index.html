@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8 text-center">
+        <img src="{{ url_for('static', filename='me.jpeg') }}" alt="個人照" class="profile-img shadow">
+
+        <h1 class="display-4">魏埼存</h1>
+        <p class="lead text-muted">歡迎來到我的個人頁面</p>
+
+        <div class="card mt-4 shadow-sm">
+            <div class="card-body text-start">
+                <h5 class="card-title">基本資訊</h5>
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item"><strong>學校：</strong> 國立勤益科技大學</li>
+                    <li class="list-group-item"><strong>系所：</strong> 資訊管理學系</li>
+                    <li class="list-group-item"><strong>興趣：</strong> 網頁開發、人工智慧</li>
+                    <li class="list-group-item"><strong>休閒：</strong> 游泳、看懸疑片、小說</li>
+                    <li class="list-group-item"><strong>自我介紹：</strong> 我是一個熱愛技術的開發者，喜歡學習新事物並分享知識。</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
